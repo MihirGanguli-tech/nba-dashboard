@@ -22,7 +22,7 @@ def clear_tables():
     #empty all of the tables except shots to avoid inserting duplicates
     conn = get_connection()
     cursor = conn.cursor()
-    cursor.execute("TRUNCATE TABLE lineup_players, lineups, player_season_stats, players, teams RESTART IDENTITY CASCADE")
+    cursor.execute("TRUNCATE TABLE lineup_players, lineups, player_season_stats, players, teams, RESTART IDENTITY CASCADE")
     conn.commit()
     conn.close()
     print("Tables cleared")
