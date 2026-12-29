@@ -14,7 +14,7 @@ from psycopg2.extras import execute_batch
 
 
 
-season = '2025-26'
+season = '2026-27'
 timeout_time = 300
 
 
