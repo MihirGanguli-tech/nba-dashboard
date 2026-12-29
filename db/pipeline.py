@@ -76,6 +76,7 @@ def load_players():
     execute_batch(cursor, """
         INSERT INTO players (player_id, team_id, player, num, position, height, weight, age)
         VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+        ON CONFLICT (player_id) DO NOTHING
     """, all_rows)
 
     conn.commit()
